@@ -1,0 +1,48 @@
+name: Aggiorna MyTV
+
+on:
+  schedule:
+    - cron: '17 5 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - channels.json
+      - update.py
+      - tests/**
+      - .github/workflows/update.yml
+
+permissions:
+  contents: read
+
+concurrency:
+  group: mytv-update-main
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - name: Scarica il catalogo
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - name: Esegui i test
+        run: python3 -m unittest discover -s tests -v
+      - name: Genera playlist e controlla i manifesti
+        run: python3 update.py --check
+      - name: Salva i file aggiornati
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- MyTV.m3u status.json
+          if git diff --cached --quiet; then
+            echo "Nessuna modifica."
+          else
+            git commit -m "Aggiorna playlist e stato sorgenti"
+            git push origin HEAD:main
+          fi
