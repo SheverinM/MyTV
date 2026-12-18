@@ -1,0 +1,448 @@
+{
+  "checked_at": "2026-12-18T11:44:22+00:00",
+  "channels": [
+    {
+      "number": 1,
+      "name": "Rai 1",
+      "sources": [
+        {
+          "source": 1,
+          "result": "http_403"
+        }
+      ],
+      "manifest_available": false
+    },
+    {
+      "number": 2,
+      "name": "Rai 2",
+      "sources": [
+        {
+          "source": 1,
+          "result": "http_403"
+        }
+      ],
+      "manifest_available": false
+    },
+    {
+      "number": 3,
+      "name": "Rai 3",
+      "sources": [
+        {
+          "source": 1,
+          "result": "http_403"
+        }
+      ],
+      "manifest_available": false
+    },
+    {
+      "number": 4,
+      "name": "Rete 4",
+      "sources": [
+        {
+          "source": 1,
+          "result": "http_403"
+        },
+        {
+          "source": 2,
+          "result": "http_403"
+        }
+      ],
+      "manifest_available": false
+    },
+    {
+      "number": 5,
+      "name": "Canale 5",
+      "sources": [
+        {
+          "source": 1,
+          "result": "http_403"
+        },
+        {
+          "source": 2,
+          "result": "http_403"
+        }
+      ],
+      "manifest_available": false
+    },
+    {
+      "number": 6,
+      "name": "Italia 1",
+      "sources": [
+        {
+          "source": 1,
+          "result": "http_403"
+        },
+        {
+          "source": 2,
+          "result": "http_403"
+        }
+      ],
+      "manifest_available": false
+    },
+    {
+      "number": 7,
+      "name": "La7",
+      "sources": [
+        {
+          "source": 1,
+          "result": "manifest_ok"
+        },
+        {
+          "source": 2,
+          "result": "unreachable"
+        },
+        {
+          "source": 3,
+          "result": "http_403"
+        },
+        {
+          "source": 4,
+          "result": "http_403"
+        }
+      ],
+      "manifest_available": true
+    },
+    {
+      "number": 8,
+      "name": "TV8",
+      "sources": [
+        {
+          "source": 1,
+          "result": "http_403"
+        }
+      ],
+      "manifest_available": false
+    },
+    {
+      "number": 9,
+      "name": "NOVE",
+      "sources": [
+        {
+          "source": 1,
+          "result": "manifest_ok"
+        },
+        {
+          "source": 2,
+          "result": "unreachable"
+        },
+        {
+          "source": 3,
+          "result": "http_400"
+        }
+      ],
+      "manifest_available": true
+    },
+    {
+      "number": 51,
+      "name": "TGCOM24",
+      "sources": [
+        {
+          "source": 1,
+          "result": "http_403"
+        }
+      ],
+      "manifest_available": false
+    },
+    {
+      "number": 48,
+      "name": "Rai News 24",
+      "sources": [
+        {
+          "source": 1,
+          "result": "manifest_ok"
+        },
+        {
+          "source": 2,
+          "result": "manifest_ok"
+        },
+        {
+          "source": 3,
+          "result": "unreachable"
+        },
+        {
+          "source": 4,
+          "result": "manifest_ok"
+        }
+      ],
+      "manifest_available": true
+    },
+    {
+      "number": 20,
+      "name": "20 Mediaset",
+      "sources": [
+        {
+          "source": 1,
+          "result": "http_403"
+        }
+      ],
+      "manifest_available": false
+    },
+    {
+      "number": 21,
+      "name": "Rai 4",
+      "sources": [
+        {
+          "source": 1,
+          "result": "http_403"
+        }
+      ],
+      "manifest_available": false
+    },
+    {
+      "number": 22,
+      "name": "Iris",
+      "sources": [
+        {
+          "source": 1,
+          "result": "http_403"
+        }
+      ],
+      "manifest_available": false
+    },
+    {
+      "number": 23,
+      "name": "Rai 5",
+      "sources": [
+        {
+          "source": 1,
+          "result": "http_403"
+        }
+      ],
+      "manifest_available": false
+    },
+    {
+      "number": 24,
+      "name": "Rai Movie",
+      "sources": [
+        {
+          "source": 1,
+          "result": "http_403"
+        }
+      ],
+      "manifest_available": false
+    },
+    {
+      "number": 25,
+      "name": "Rai Premium",
+      "sources": [
+        {
+          "source": 1,
+          "result": "http_403"
+        },
+        {
+          "source": 2,
+          "result": "http_403"
+        }
+      ],
+      "manifest_available": false
+    },
+    {
+      "number": 27,
+      "name": "Twenty Seven",
+      "sources": [
+        {
+          "source": 1,
+          "result": "http_403"
+        }
+      ],
+      "manifest_available": false
+    },
+    {
+      "number": 28,
+      "name": "TV2000",
+      "sources": [
+        {
+          "source": 1,
+          "result": "manifest_ok"
+        },
+        {
+          "source": 2,
+          "result": "manifest_ok"
+        }
+      ],
+      "manifest_available": true
+    },
+    {
+      "number": 30,
+      "name": "La 5",
+      "sources": [
+        {
+          "source": 1,
+          "result": "http_403"
+        }
+      ],
+      "manifest_available": false
+    },
+    {
+      "number": 32,
+      "name": "QVC",
+      "sources": [
+        {
+          "source": 1,
+          "result": "manifest_ok"
+        }
+      ],
+      "manifest_available": true
+    },
+    {
+      "number": 34,
+      "name": "Cine34",
+      "sources": [
+        {
+          "source": 1,
+          "result": "http_403"
+        }
+      ],
+      "manifest_available": false
+    },
+    {
+      "number": 35,
+      "name": "Focus",
+      "sources": [
+        {
+          "source": 1,
+          "result": "http_403"
+        }
+      ],
+      "manifest_available": false
+    },
+    {
+      "number": 39,
+      "name": "Top Crime",
+      "sources": [
+        {
+          "source": 1,
+          "result": "http_403"
+        }
+      ],
+      "manifest_available": false
+    },
+    {
+      "number": 40,
+      "name": "Boing",
+      "sources": [
+        {
+          "source": 1,
+          "result": "http_403"
+        }
+      ],
+      "manifest_available": false
+    },
+    {
+      "number": 42,
+      "name": "Rai Gulp",
+      "sources": [
+        {
+          "source": 1,
+          "result": "http_403"
+        },
+        {
+          "source": 2,
+          "result": "http_403"
+        }
+      ],
+      "manifest_available": false
+    },
+    {
+      "number": 46,
+      "name": "Cartoonito",
+      "sources": [
+        {
+          "source": 1,
+          "result": "http_403"
+        }
+      ],
+      "manifest_available": false
+    },
+    {
+      "number": 47,
+      "name": "Super!",
+      "sources": [
+        {
+          "source": 1,
+          "result": "manifest_ok"
+        },
+        {
+          "source": 2,
+          "result": "http_403"
+        },
+        {
+          "source": 3,
+          "result": "http_404"
+        }
+      ],
+      "manifest_available": true
+    },
+    {
+      "number": 49,
+      "name": "Italia 2",
+      "sources": [
+        {
+          "source": 1,
+          "result": "http_403"
+        }
+      ],
+      "manifest_available": false
+    },
+    {
+      "number": 54,
+      "name": "Rai Storia",
+      "sources": [
+        {
+          "source": 1,
+          "result": "http_403"
+        }
+      ],
+      "manifest_available": false
+    },
+    {
+      "number": 55,
+      "name": "Mediaset Extra",
+      "sources": [
+        {
+          "source": 1,
+          "result": "http_403"
+        }
+      ],
+      "manifest_available": false
+    },
+    {
+      "number": 58,
+      "name": "Rai Sport",
+      "sources": [
+        {
+          "source": 1,
+          "result": "http_403"
+        },
+        {
+          "source": 2,
+          "result": "unreachable"
+        }
+      ],
+      "manifest_available": false
+    },
+    {
+      "number": 60,
+      "name": "Sportitalia",
+      "sources": [
+        {
+          "source": 1,
+          "result": "http_403"
+        },
+        {
+          "source": 2,
+          "result": "http_403"
+        },
+        {
+          "source": 3,
+          "result": "http_403"
+        }
+      ],
+      "manifest_available": false
+    }
+  ],
+  "manifest_available": 6,
+  "total_channels": 33,
+  "total_sources": 52,
+  "note": "Controllo del manifesto HLS dalla rete GitHub, non della riproduzione video sul dispositivo. Nessun indirizzo eliminato o sostituito automaticamente."
+}
