@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-18T11:57:18+00:00",
+  "checked_at": "2026-12-18T12:13:03+00:00",
   "channels": [
     {
       "number": 1,
@@ -427,7 +427,7 @@
       "sources": [
         {
           "source": 1,
-          "result": "unreachable"
+          "result": "http_403"
         },
         {
           "source": 2,
@@ -467,7 +467,7 @@
       {
         "number": 4,
         "name": "Rete 4",
-        "state": "page_unavailable"
+        "state": "no_new_public_hls"
       },
       {
         "number": 5,
@@ -616,5 +616,212 @@
       }
     ],
     "note": "Solo pagine ufficiali e pubbliche; mai playlist esterne. Nessun link attivo o riserva esistente viene rimosso."
+  },
+  "external_discovery": {
+    "sources": [
+      {
+        "name": "OpenIPTVItaly",
+        "state": "ok",
+        "counts": {
+          "matched": 33,
+          "already_present": 12,
+          "not_hls": 17,
+          "unsupported_or_private": 2,
+          "unmatched": 92,
+          "candidate": 1,
+          "new_host_review": 1,
+          "tested": 1,
+          "not_confirmed": 1
+        },
+        "review_hosts": [
+          {
+            "number": 60,
+            "host": "sportsitalia-samsungitaly.amagi.tv"
+          }
+        ]
+      },
+      {
+        "name": "IPTV-org Italia",
+        "state": "ok",
+        "counts": {
+          "unmatched": 322,
+          "matched": 56,
+          "already_present": 10,
+          "unsupported_or_private": 20,
+          "candidate": 8,
+          "new_host_review": 17,
+          "not_hls": 1,
+          "tested": 8,
+          "not_confirmed": 8
+        },
+        "review_hosts": [
+          {
+            "number": 1,
+            "host": "r.eu.cdn-redge.media"
+          },
+          {
+            "number": 2,
+            "host": "d3k8wzt41aflvx.cloudfront.net"
+          },
+          {
+            "number": 2,
+            "host": "n-5-1.eu.cdn-redge.media"
+          },
+          {
+            "number": 3,
+            "host": "d3k8wzt41aflvx.cloudfront.net"
+          },
+          {
+            "number": 3,
+            "host": "r.eu.cdn-redge.media"
+          },
+          {
+            "number": 4,
+            "host": "n-5-1.eu.cdn-redge.media"
+          },
+          {
+            "number": 5,
+            "host": "n-5-1.eu.cdn-redge.media"
+          },
+          {
+            "number": 6,
+            "host": "n-5-1.eu.cdn-redge.media"
+          },
+          {
+            "number": 7,
+            "host": "d3k8wzt41aflvx.cloudfront.net"
+          },
+          {
+            "number": 7,
+            "host": "n-5-1.eu.cdn-redge.media"
+          },
+          {
+            "number": 48,
+            "host": "d3k8wzt41aflvx.cloudfront.net"
+          },
+          {
+            "number": 48,
+            "host": "n-5-1.eu.cdn-redge.media"
+          },
+          {
+            "number": 49,
+            "host": "59d7d6f47d7fc.streamlock.net"
+          },
+          {
+            "number": 51,
+            "host": "d3k8wzt41aflvx.cloudfront.net"
+          },
+          {
+            "number": 51,
+            "host": "n-5-1.eu.cdn-redge.media"
+          },
+          {
+            "number": 54,
+            "host": "d3k8wzt41aflvx.cloudfront.net"
+          },
+          {
+            "number": 55,
+            "host": "r.eu.cdn-redge.media"
+          }
+        ]
+      }
+    ],
+    "candidate_count": 9,
+    "tested": 9,
+    "added_count": 0,
+    "added": [],
+    "unconfirmed": [
+      {
+        "number": 58,
+        "name": "Rai Sport",
+        "host": "raisportuno3-live.akamaized.net",
+        "result": "live_not_confirmed",
+        "from": [
+          "OpenIPTVItaly"
+        ],
+        "geo_labeled": false
+      },
+      {
+        "number": 5,
+        "name": "Canale 5",
+        "host": "live3-mediaset-it.akamaized.net",
+        "result": "live_not_confirmed",
+        "from": [
+          "IPTV-org Italia"
+        ],
+        "geo_labeled": true
+      },
+      {
+        "number": 34,
+        "name": "Cine34",
+        "host": "live3-mediaset-it.akamaized.net",
+        "result": "live_not_confirmed",
+        "from": [
+          "IPTV-org Italia"
+        ],
+        "geo_labeled": true
+      },
+      {
+        "number": 22,
+        "name": "Iris",
+        "host": "live3-mediaset-it.akamaized.net",
+        "result": "live_not_confirmed",
+        "from": [
+          "IPTV-org Italia"
+        ],
+        "geo_labeled": true
+      },
+      {
+        "number": 6,
+        "name": "Italia 1",
+        "host": "live3-mediaset-it.akamaized.net",
+        "result": "live_not_confirmed",
+        "from": [
+          "IPTV-org Italia"
+        ],
+        "geo_labeled": true
+      },
+      {
+        "number": 49,
+        "name": "Italia 2",
+        "host": "live3-mediaset-it.akamaized.net",
+        "result": "live_not_confirmed",
+        "from": [
+          "IPTV-org Italia"
+        ],
+        "geo_labeled": true
+      },
+      {
+        "number": 55,
+        "name": "Mediaset Extra",
+        "host": "live3-mediaset-it.akamaized.net",
+        "result": "live_not_confirmed",
+        "from": [
+          "IPTV-org Italia"
+        ],
+        "geo_labeled": true
+      },
+      {
+        "number": 51,
+        "name": "TGCOM24",
+        "host": "live2-mediaset-it.akamaized.net",
+        "result": "live_not_confirmed",
+        "from": [
+          "IPTV-org Italia"
+        ],
+        "geo_labeled": true
+      },
+      {
+        "number": 48,
+        "name": "Rai News 24",
+        "host": "rainews1-live.akamaized.net",
+        "result": "live_not_confirmed",
+        "from": [
+          "IPTV-org Italia"
+        ],
+        "geo_labeled": false
+      }
+    ],
+    "note": "Le playlist esterne sono solo fonti; nessun indirizzo non verificato o host CDN non riconosciuto è aggiunto al catalogo. Non si usano UA esterni, DRM, token o proxy."
   }
 }
