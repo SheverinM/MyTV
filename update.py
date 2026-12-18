@@ -9,6 +9,7 @@ from pathlib import Path
 import re
 import socket
 import official
+import external
 from urllib.error import HTTPError, URLError
 from urllib.parse import parse_qsl, urlsplit
 from urllib.request import HTTPRedirectHandler, ProxyHandler, Request, build_opener
@@ -23,6 +24,12 @@ def valid_public_url(url):
     try:
         p = urlsplit(url)
         if p.scheme != "https" or not p.hostname or p.username or p.password or p.fragment or p.port not in (None, 443):
+            return False
+        # Signed JWTs can appear in the path, not only in query strings.
+        # Reject them rather than propagating access tokens from a source feed.
+        if re.search(r"(?i)eyJ[a-z0-9_-]+\.[a-z0-9_-]+\.[a-z0-9_-]+",p.path):
+            return False
+        if re.search(r"(?i)(?:^|/)(?:access[_-]?token|auth[_-]?token|jwt|signature|token)(?:/|=)",p.path):
             return False
         if p.query:
             # Only the public Rai relinker parameters already used by the app.
@@ -112,6 +119,14 @@ def check(channels):
             "total_channels":len(rows),"total_sources":len(entries),
             "note":"Controllo del manifesto HLS dalla rete GitHub, non della riproduzione video sul dispositivo. Nessun indirizzo eliminato o sostituito automaticamente."}
 
+def record_added(status,added):
+    row=next(c for c in status["channels"] if c["number"]==added["number"])
+    row["sources"].append({"source":added["source"],"result":"manifest_ok"})
+    if not row["manifest_available"]:
+        row["manifest_available"]=True
+        status["manifest_available"]+=1
+    status["total_sources"]+=1
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check",action="store_true",help="Controlla i manifesti e cerca riserve dalle pagine ufficiali")
@@ -128,15 +143,18 @@ def main():
                 lambda url,hosts: official.probe_live(url,hosts,valid_public_url,assert_public_host))
             status["official_discovery"]=results
             for added in results["added"]:
-                row=next(c for c in status["channels"] if c["number"]==added["number"])
-                row["sources"].append({"source":added["source"],"result":"manifest_ok"})
-                if not row["manifest_available"]:
-                    row["manifest_available"]=True
-                    status["manifest_available"]+=1
-                status["total_sources"]+=1
-            if results["added_count"]:
+                record_added(status,added)
+            feeds=external.load_sources(ROOT/"sources.json")
+            hybrid=external.discover(channels,feeds,status,
+                lambda url:external.load_feed(url,assert_public_host),valid_public_url,
+                lambda url,hosts:official.probe_live(url,hosts,valid_public_url,assert_public_host))
+            status["external_discovery"]=hybrid
+            for added in hybrid["added"]:
+                record_added(status,added)
+            if results["added_count"] or hybrid["added_count"]:
                 (ROOT/"channels.json").write_text(json.dumps({"channels":channels},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
             print(f"Nuove riserve ufficiali confermate: {results['added_count']}")
+            print(f"Nuove riserve confermate da playlist autorizzate: {hybrid['added_count']}")
     playlist=render(channels)
     (ROOT/"MyTV.m3u").write_text(playlist,encoding="utf-8")
     print(f"Playlist generata: {len(channels)} canali, {playlist.count('#EXTINF:')} indirizzi.")

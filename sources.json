@@ -1,0 +1,18 @@
+{
+  "sources": [
+    {
+      "name": "OpenIPTVItaly",
+      "url": "https://raw.githubusercontent.com/xN1ckuz/OpenIPTVItaly/refs/heads/main/OpenIPTVItaly.m3u",
+      "project": "https://github.com/xN1ckuz/OpenIPTVItaly",
+      "license": "MIT",
+      "enabled": true
+    },
+    {
+      "name": "IPTV-org Italia",
+      "url": "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/it.m3u",
+      "project": "https://github.com/iptv-org/iptv",
+      "license": "Unlicense",
+      "enabled": true
+    }
+  ]
+}

@@ -11,6 +11,8 @@ on:
       - update.py
       - official.py
       - official_sources.json
+      - external.py
+      - sources.json
       - tests/**
       - .github/workflows/update.yml
 
@@ -25,7 +27,7 @@ jobs:
   update:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     permissions:
       contents: write
     steps:

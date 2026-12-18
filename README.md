@@ -16,7 +16,10 @@ Nella versione 0.13 dell'app, aprire **Sorgenti** → **Configura liste M3U**. A
 - `update.py`: valida il catalogo, deduplica sorgenti, rigenera la playlist e, con `--check`, verifica la raggiungibilità dei manifesti HLS.
 - `status.json`: esito dell'ultimo controllo e della ricerca delle riserve da parte della rete GitHub.
 - `official_sources.json`: registro delle pagine ufficiali per canale.
-- `official.py`: ricerca di URL HLS live pubblicamente dichiarati dalle emittenti, senza importare playlist di terzi.
+- `official.py`: ricerca di URL HLS live pubblicamente dichiarati dalle emittenti.
+- `sources.json`: playlist esterne consultate esclusivamente per individuare indirizzi candidati.
+- `external.py`: integrazione selettiva e verifica delle nuove riserve HLS, senza copiare le playlist complete.
+- `licenses/`: attribuzioni e licenze dei progetti esterni.
 - `.github/workflows/update.yml`: automazione giornaliera alle 05:17 UTC e avvio manuale da Actions → Aggiorna MyTV → Run workflow. Anche le modifiche a catalogo, fonti ufficiali, script, test o workflow avviano l'aggiornamento.
 
 Per aggiungere o aggiornare una sorgente autorizzata, modificare `channels.json` su GitHub e salvare. I risultati vengono pubblicati automaticamente. Per rimuoverla definitivamente si modifica il catalogo; un semplice errore di rete non comporta eliminazioni automatiche.
@@ -31,9 +34,21 @@ Per aggiungere o aggiornare una sorgente autorizzata, modificare `channels.json`
 
 La configurazione iniziale include 30 pagine ufficiali di dirette e 3 canali da verificare manualmente (NOVE, Super!, Sportitalia). Un sito ufficiale che non pubblica un manifesto HLS utilizzabile può non produrre alcuna nuova riserva. Un eventuale nuovo host può essere verificato e aggiunto manualmente al catalogo, se autorizzato.
 
+## Ricerca ibrida dalle playlist pubbliche
+
+Alle pagine ufficiali si aggiungono due progetti con licenza aperta per le rispettive raccolte:
+- [OpenIPTVItaly](https://github.com/xN1ckuz/OpenIPTVItaly) (MIT; si veda `licenses/OpenIPTVItaly.txt`).
+- [IPTV-org](https://github.com/iptv-org/iptv) (Unlicense; si veda `licenses/IPTV-org.txt`), limitatamente al file italiano.
+
+Le licenze delle raccolte non attribuiscono diritti sui contenuti delle emittenti. Utilizziamo soltanto riferimenti a stream pubblici in chiaro; non vengono copiate le grafiche o i programmi. Tutti gli altri canali, i VOD, i flussi DASH, gli URL con token o direttive di accesso non supportate, i duplicati e gli host non riconosciuti sono esclusi. Le indicazioni di user-agent presenti nella lista non sono mai applicate: il link deve funzionare direttamente con la richiesta ordinaria del nostro controllo.
+
+Solo un canale già presente, identificato per nome e, quando disponibile, LCN, può ricevere una nuova riserva. Gli host ammessi sono quelli già noti per il canale, i domini delle emittenti e pochi CDN identificati con regole specifiche per il singolo canale. I CDN sconosciuti sono segnalati in `status.json` per verifica. L'indirizzo deve restituire un manifesto HLS live non esplicitamente cifrato senza direttive o credenziali speciali; non scarichiamo segmenti video. I controlli remoti non equivalgono comunque alla riproduzione effettiva sul dispositivo.
+
+Se la fonte esterna non è disponibile o non fornisce nuove riserve confermate, la playlist esistente resta intatta. Le due fonti si possono disattivare o gestire in `sources.json`. Le liste senza licenza chiara non sono state integrate. Nessun aggiornamento APK è richiesto.
+
 ## Limiti e sicurezza
 
-Il repository è pubblico: non inserire credenziali, indirizzi privati, cookie, URL con token o link che richiedono abbonamento. Utilizzare esclusivamente streaming che si è autorizzati a condividere. Il catalogo iniziale riprende il backup e il file M3U già in uso; i collegamenti non includono il token temporaneo presente nel backup. Non ospitiamo contenuti video. Non importiamo playlist M3U di terzi, nemmeno come fonti di ricerca.
+Il repository è pubblico: non inserire credenziali, indirizzi privati, cookie, URL con token o link che richiedono abbonamento. Utilizzare esclusivamente streaming che si è autorizzati a condividere. Il catalogo iniziale riprende il backup e il file M3U già in uso; i collegamenti non includono il token temporaneo presente nel backup. Non ospitiamo contenuti video. Non importiamo intere playlist M3U di terzi nell’app. La sola playlist utilizzata da MyTV rimane la nostra M3U.
 
 Il controllo remoto verifica solo che l'endpoint restituisca un manifesto HLS in HTTPS, non il primo fotogramma, la continuità del video o l'accessibilità dal Paese/dispositivo dell'utente. Un HTTP 403, per esempio, può dipendere da restrizioni geografiche. Tutte le sorgenti sono conservate, anche quando il controllo non riesce. Il collaudo di MyTV sul dispositivo resta decisivo.
 
