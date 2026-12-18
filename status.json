@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-18T11:44:22+00:00",
+  "checked_at": "2026-12-18T11:57:18+00:00",
   "channels": [
     {
       "number": 1,
@@ -227,7 +227,7 @@
       "sources": [
         {
           "source": 1,
-          "result": "http_403"
+          "result": "not_m3u"
         },
         {
           "source": 2,
@@ -334,7 +334,7 @@
       "sources": [
         {
           "source": 1,
-          "result": "http_403"
+          "result": "not_m3u"
         },
         {
           "source": 2,
@@ -412,7 +412,7 @@
       "sources": [
         {
           "source": 1,
-          "result": "http_403"
+          "result": "not_m3u"
         },
         {
           "source": 2,
@@ -427,7 +427,7 @@
       "sources": [
         {
           "source": 1,
-          "result": "http_403"
+          "result": "unreachable"
         },
         {
           "source": 2,
@@ -444,5 +444,177 @@
   "manifest_available": 6,
   "total_channels": 33,
   "total_sources": 52,
-  "note": "Controllo del manifesto HLS dalla rete GitHub, non della riproduzione video sul dispositivo. Nessun indirizzo eliminato o sostituito automaticamente."
+  "note": "Controllo del manifesto HLS dalla rete GitHub, non della riproduzione video sul dispositivo. Nessun indirizzo eliminato o sostituito automaticamente.",
+  "official_discovery": {
+    "added_count": 0,
+    "added": [],
+    "channels": [
+      {
+        "number": 1,
+        "name": "Rai 1",
+        "state": "no_new_public_hls"
+      },
+      {
+        "number": 2,
+        "name": "Rai 2",
+        "state": "no_new_public_hls"
+      },
+      {
+        "number": 3,
+        "name": "Rai 3",
+        "state": "no_new_public_hls"
+      },
+      {
+        "number": 4,
+        "name": "Rete 4",
+        "state": "page_unavailable"
+      },
+      {
+        "number": 5,
+        "name": "Canale 5",
+        "state": "no_new_public_hls"
+      },
+      {
+        "number": 6,
+        "name": "Italia 1",
+        "state": "no_new_public_hls"
+      },
+      {
+        "number": 7,
+        "name": "La7",
+        "state": "existing_manifest_available"
+      },
+      {
+        "number": 8,
+        "name": "TV8",
+        "state": "no_new_public_hls"
+      },
+      {
+        "number": 9,
+        "name": "NOVE",
+        "state": "existing_manifest_available"
+      },
+      {
+        "number": 51,
+        "name": "TGCOM24",
+        "state": "no_new_public_hls"
+      },
+      {
+        "number": 48,
+        "name": "Rai News 24",
+        "state": "existing_manifest_available"
+      },
+      {
+        "number": 20,
+        "name": "20 Mediaset",
+        "state": "no_new_public_hls"
+      },
+      {
+        "number": 21,
+        "name": "Rai 4",
+        "state": "no_new_public_hls"
+      },
+      {
+        "number": 22,
+        "name": "Iris",
+        "state": "no_new_public_hls"
+      },
+      {
+        "number": 23,
+        "name": "Rai 5",
+        "state": "no_new_public_hls"
+      },
+      {
+        "number": 24,
+        "name": "Rai Movie",
+        "state": "no_new_public_hls"
+      },
+      {
+        "number": 25,
+        "name": "Rai Premium",
+        "state": "no_new_public_hls"
+      },
+      {
+        "number": 27,
+        "name": "Twenty Seven",
+        "state": "no_new_public_hls"
+      },
+      {
+        "number": 28,
+        "name": "TV2000",
+        "state": "existing_manifest_available"
+      },
+      {
+        "number": 30,
+        "name": "La 5",
+        "state": "no_new_public_hls"
+      },
+      {
+        "number": 32,
+        "name": "QVC",
+        "state": "existing_manifest_available"
+      },
+      {
+        "number": 34,
+        "name": "Cine34",
+        "state": "no_new_public_hls"
+      },
+      {
+        "number": 35,
+        "name": "Focus",
+        "state": "no_new_public_hls"
+      },
+      {
+        "number": 39,
+        "name": "Top Crime",
+        "state": "no_new_public_hls"
+      },
+      {
+        "number": 40,
+        "name": "Boing",
+        "state": "no_new_public_hls"
+      },
+      {
+        "number": 42,
+        "name": "Rai Gulp",
+        "state": "no_new_public_hls"
+      },
+      {
+        "number": 46,
+        "name": "Cartoonito",
+        "state": "no_new_public_hls"
+      },
+      {
+        "number": 47,
+        "name": "Super!",
+        "state": "existing_manifest_available"
+      },
+      {
+        "number": 49,
+        "name": "Italia 2",
+        "state": "no_new_public_hls"
+      },
+      {
+        "number": 54,
+        "name": "Rai Storia",
+        "state": "no_new_public_hls"
+      },
+      {
+        "number": 55,
+        "name": "Mediaset Extra",
+        "state": "no_new_public_hls"
+      },
+      {
+        "number": 58,
+        "name": "Rai Sport",
+        "state": "no_new_public_hls"
+      },
+      {
+        "number": 60,
+        "name": "Sportitalia",
+        "state": "manual_review"
+      }
+    ],
+    "note": "Solo pagine ufficiali e pubbliche; mai playlist esterne. Nessun link attivo o riserva esistente viene rimosso."
+  }
 }
