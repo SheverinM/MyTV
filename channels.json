@@ -1,0 +1,266 @@
+{
+  "channels": [
+    {
+      "number": 1,
+      "name": "Rai 1",
+      "url": "https://raiuno3-live.akamaized.net/hls/live/2017910/raiuno3/raiuno3/playlist.m3u8",
+      "alternatives": [],
+      "group": "RAI"
+    },
+    {
+      "number": 2,
+      "name": "Rai 2",
+      "url": "https://raidue3-live.akamaized.net/hls/live/2017983/raidue3/raidue3/playlist.m3u8",
+      "alternatives": [],
+      "group": "RAI"
+    },
+    {
+      "number": 3,
+      "name": "Rai 3",
+      "url": "https://raitre3-live.akamaized.net/hls/live/2018002/raitre3/raitre3/playlist.m3u8",
+      "alternatives": [],
+      "group": "RAI"
+    },
+    {
+      "number": 4,
+      "name": "Rete 4",
+      "url": "https://live02-col.msf.cdn.mediaset.net/live/ch-r4/r4-clr.isml/index.m3u8",
+      "alternatives": [
+        "https://live02-seg.msf.cdn.mediaset.net/live/ch-r4/r4-clr.isml/index.m3u8"
+      ],
+      "group": "MEDIASET"
+    },
+    {
+      "number": 5,
+      "name": "Canale 5",
+      "url": "https://live02-col.msf.cdn.mediaset.net/live/ch-c5/c5-clr.isml/index.m3u8",
+      "alternatives": [
+        "https://live02-seg.msf.cdn.mediaset.net/live/ch-c5/c5-clr.isml/index.m3u8"
+      ],
+      "group": "MEDIASET"
+    },
+    {
+      "number": 6,
+      "name": "Italia 1",
+      "url": "https://live02-col.msf.cdn.mediaset.net/live/ch-i1/i1-clr.isml/index.m3u8",
+      "alternatives": [
+        "https://live02-seg.msf.cdn.mediaset.net/live/ch-i1/i1-clr.isml/index.m3u8"
+      ],
+      "group": "MEDIASET"
+    },
+    {
+      "number": 7,
+      "name": "La7",
+      "url": "https://d1chghleocc9sm.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-evfku205gqrtf/Live.m3u8",
+      "alternatives": [
+        "https://d3749synfikwkv.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-74ylxpgd78bpb/Live.m3u8",
+        "https://d15umi5iaezxgx.cloudfront.net/LA7/CLN/HLS-B/Live_1280x720_.m3u8",
+        "https://d15umi5iaezxgx.cloudfront.net/LA7/CLN/HLS-B/Live.m3u8"
+      ],
+      "group": "LA7"
+    },
+    {
+      "number": 8,
+      "name": "TV8",
+      "url": "https://hlslive-web-gcdn-skycdn-it.akamaized.net/OFF/11223/tv8web/master.m3u8",
+      "alternatives": [],
+      "group": "SKY"
+    },
+    {
+      "number": 9,
+      "name": "NOVE",
+      "url": "https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/NOVE/CMAF/index.m3u8",
+      "alternatives": [
+        "https://amg16146-wbdi-amg16146c1-samsung-it-1831.playouts.now.amagi.tv/playlist/amg16146-warnerbrosdiscoveryitalia-nove-samsungit/playlist.m3u8",
+        "https://sbshdlu5-lh.akamaihd.net/i/sbshdl_3@810997/master.m3u8"
+      ],
+      "group": "DISCOVERY"
+    },
+    {
+      "number": 51,
+      "name": "TGCOM24",
+      "url": "https://live02-seg.msf.cdn.mediaset.net/live/ch-kf/kf-clr.isml/index.m3u8",
+      "alternatives": [],
+      "group": "MEDIASET"
+    },
+    {
+      "number": 48,
+      "name": "Rai News 24",
+      "url": "https://rainews2-live.akamaized.net/hls/live/598327/rainews2/rainews2/playlist.m3u8",
+      "alternatives": [
+        "https://8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/rainews1/hls/playlist_mo.m3u8",
+        "https://rainews-live.akamaized.net/hls/live/2007836/rainews_1/master.m3u8",
+        "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=1&output=16"
+      ],
+      "group": "RAI"
+    },
+    {
+      "number": 20,
+      "name": "20 Mediaset",
+      "url": "https://live02-seg.msf.cdn.mediaset.net/live/ch-lb/lb-clr.isml/index.m3u8",
+      "alternatives": [],
+      "group": "MEDIASET"
+    },
+    {
+      "number": 21,
+      "name": "Rai 4",
+      "url": "https://raiquattro3-live.akamaized.net/hls/live/2018003/raiquattro3/raiquattro3/playlist.m3u8",
+      "alternatives": [],
+      "group": "RAI"
+    },
+    {
+      "number": 22,
+      "name": "Iris",
+      "url": "https://live02-seg.msf.cdn.mediaset.net/live/ch-ki/ki-clr.isml/index.m3u8",
+      "alternatives": [],
+      "group": "MEDIASET"
+    },
+    {
+      "number": 23,
+      "name": "Rai 5",
+      "url": "https://raicinque3-live.akamaized.net/hls/live/2018007/raicinque3/raicinque3/playlist.m3u8",
+      "alternatives": [],
+      "group": "RAI"
+    },
+    {
+      "number": 24,
+      "name": "Rai Movie",
+      "url": "https://raimovie3-live.akamaized.net/hls/live/2018010/raimovie3/raimovie3/playlist.m3u8",
+      "alternatives": [],
+      "group": "RAI"
+    },
+    {
+      "number": 25,
+      "name": "Rai Premium",
+      "url": "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746992&output=16",
+      "alternatives": [
+        "https://raipremium3-live.akamaized.net/hls/live/2018013/raipremium3/raipremium3/playlist.m3u8"
+      ],
+      "group": "RAI"
+    },
+    {
+      "number": 27,
+      "name": "Twenty Seven",
+      "url": "https://live02-seg.msf.cdn.mediaset.net/live/ch-ts/ts-clr.isml/index.m3u8",
+      "alternatives": [],
+      "group": "MEDIASET"
+    },
+    {
+      "number": 28,
+      "name": "TV2000",
+      "url": "https://hls.live2.meride.tv/hls/live/2028947/pu934tjb/playlist.m3u8",
+      "alternatives": [
+        "https://hls-live-tv2000.akamaized.net/hls/live/2028510/tv2000/master.m3u8"
+      ],
+      "group": "ALTRO"
+    },
+    {
+      "number": 30,
+      "name": "La 5",
+      "url": "https://live02-seg.msf.cdn.mediaset.net/live/ch-ka/ka-clr.isml/index.m3u8",
+      "alternatives": [],
+      "group": "MEDIASET"
+    },
+    {
+      "number": 32,
+      "name": "QVC",
+      "url": "https://qrg.akamaized.net/hls/live/2017383/lsqvc1it/master.m3u8",
+      "alternatives": [],
+      "group": "ALTRO"
+    },
+    {
+      "number": 34,
+      "name": "Cine34",
+      "url": "https://live02-seg.msf.cdn.mediaset.net/live/ch-b6/b6-clr.isml/index.m3u8",
+      "alternatives": [],
+      "group": "MEDIASET"
+    },
+    {
+      "number": 35,
+      "name": "Focus",
+      "url": "https://live02-seg.msf.cdn.mediaset.net/live/ch-fu/fu-clr.isml/index.m3u8",
+      "alternatives": [],
+      "group": "MEDIASET"
+    },
+    {
+      "number": 39,
+      "name": "Top Crime",
+      "url": "https://live02-seg.msf.cdn.mediaset.net/live/ch-lt/lt-clr.isml/index.m3u8",
+      "alternatives": [],
+      "group": "MEDIASET"
+    },
+    {
+      "number": 40,
+      "name": "Boing",
+      "url": "https://live02-seg.msf.cdn.mediaset.net/live/ch-kb/kb-clr.isml/index.m3u8",
+      "alternatives": [],
+      "group": "MEDIASET"
+    },
+    {
+      "number": 42,
+      "name": "Rai Gulp",
+      "url": "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746953&output=16",
+      "alternatives": [
+        "https://raigulp3-live.akamaized.net/hls/live/2018015/raigulp3/raigulp3/playlist.m3u8"
+      ],
+      "group": "RAI"
+    },
+    {
+      "number": 46,
+      "name": "Cartoonito",
+      "url": "https://live02-seg.msf.cdn.mediaset.net/live/ch-la/la-clr.isml/index.m3u8",
+      "alternatives": [],
+      "group": "MEDIASET"
+    },
+    {
+      "number": 47,
+      "name": "Super!",
+      "url": "https://495c5a85d9074f29acffeaea9e0215eb.msvdn.net/super/super_main/super_main_hbbtv/playlist.m3u8",
+      "alternatives": [
+        "https://vimnitaly.akamaized.net/hls/live/2094034/super/master.m3u8",
+        "https://viacomitalytest-lh.akamaihd.net/i/sbshdlive_1@357018/master.m3u8"
+      ],
+      "group": "ALTRO"
+    },
+    {
+      "number": 49,
+      "name": "Italia 2",
+      "url": "https://live02-seg.msf.cdn.mediaset.net/live/ch-i2/i2-clr.isml/index.m3u8",
+      "alternatives": [],
+      "group": "MEDIASET"
+    },
+    {
+      "number": 54,
+      "name": "Rai Storia",
+      "url": "https://raistoria3-live.akamaized.net/hls/live/2018017/raistoria3/raistoria3/playlist.m3u8",
+      "alternatives": [],
+      "group": "RAI"
+    },
+    {
+      "number": 55,
+      "name": "Mediaset Extra",
+      "url": "https://live02-seg.msf.cdn.mediaset.net/live/ch-kq/kq-clr.isml/index.m3u8",
+      "alternatives": [],
+      "group": "MEDIASET"
+    },
+    {
+      "number": 58,
+      "name": "Rai Sport",
+      "url": "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=358025&output=16",
+      "alternatives": [
+        "https://raisport1-live.akamaized.net/hls/live/2003183/raisport1/master.m3u8"
+      ],
+      "group": "RAI"
+    },
+    {
+      "number": 60,
+      "name": "Sportitalia",
+      "url": "https://distribution.sportitalialive.it/sportitalia/sihd_abr2/playlist.m3u8",
+      "alternatives": [
+        "https://sportitaliaamd.akamaized.net/live/Sportitalia/hls/F59D8EB0332E783633CDDE8E265844975635D24F/index.m3u8",
+        "https://di-kzbhv8pw.vo.lswcdn.net/sportitalia/sihd_480p/chunklist.m3u8"
+      ],
+      "group": "SPORT"
+    }
+  ]
+}

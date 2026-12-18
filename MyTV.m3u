@@ -1,0 +1,105 @@
+#EXTM3U
+#EXTINF:-1 tvg-chno="1" tvg-name="Rai 1" group-title="RAI",Rai 1
+https://raiuno3-live.akamaized.net/hls/live/2017910/raiuno3/raiuno3/playlist.m3u8
+#EXTINF:-1 tvg-chno="2" tvg-name="Rai 2" group-title="RAI",Rai 2
+https://raidue3-live.akamaized.net/hls/live/2017983/raidue3/raidue3/playlist.m3u8
+#EXTINF:-1 tvg-chno="3" tvg-name="Rai 3" group-title="RAI",Rai 3
+https://raitre3-live.akamaized.net/hls/live/2018002/raitre3/raitre3/playlist.m3u8
+#EXTINF:-1 tvg-chno="4" tvg-name="Rete 4" group-title="MEDIASET",Rete 4
+https://live02-col.msf.cdn.mediaset.net/live/ch-r4/r4-clr.isml/index.m3u8
+#EXTINF:-1 tvg-chno="4" tvg-name="Rete 4" group-title="MEDIASET",Rete 4
+https://live02-seg.msf.cdn.mediaset.net/live/ch-r4/r4-clr.isml/index.m3u8
+#EXTINF:-1 tvg-chno="5" tvg-name="Canale 5" group-title="MEDIASET",Canale 5
+https://live02-col.msf.cdn.mediaset.net/live/ch-c5/c5-clr.isml/index.m3u8
+#EXTINF:-1 tvg-chno="5" tvg-name="Canale 5" group-title="MEDIASET",Canale 5
+https://live02-seg.msf.cdn.mediaset.net/live/ch-c5/c5-clr.isml/index.m3u8
+#EXTINF:-1 tvg-chno="6" tvg-name="Italia 1" group-title="MEDIASET",Italia 1
+https://live02-col.msf.cdn.mediaset.net/live/ch-i1/i1-clr.isml/index.m3u8
+#EXTINF:-1 tvg-chno="6" tvg-name="Italia 1" group-title="MEDIASET",Italia 1
+https://live02-seg.msf.cdn.mediaset.net/live/ch-i1/i1-clr.isml/index.m3u8
+#EXTINF:-1 tvg-chno="7" tvg-name="La7" group-title="LA7",La7
+https://d1chghleocc9sm.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-evfku205gqrtf/Live.m3u8
+#EXTINF:-1 tvg-chno="7" tvg-name="La7" group-title="LA7",La7
+https://d3749synfikwkv.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-74ylxpgd78bpb/Live.m3u8
+#EXTINF:-1 tvg-chno="7" tvg-name="La7" group-title="LA7",La7
+https://d15umi5iaezxgx.cloudfront.net/LA7/CLN/HLS-B/Live_1280x720_.m3u8
+#EXTINF:-1 tvg-chno="7" tvg-name="La7" group-title="LA7",La7
+https://d15umi5iaezxgx.cloudfront.net/LA7/CLN/HLS-B/Live.m3u8
+#EXTINF:-1 tvg-chno="8" tvg-name="TV8" group-title="SKY",TV8
+https://hlslive-web-gcdn-skycdn-it.akamaized.net/OFF/11223/tv8web/master.m3u8
+#EXTINF:-1 tvg-chno="9" tvg-name="NOVE" group-title="DISCOVERY",NOVE
+https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/NOVE/CMAF/index.m3u8
+#EXTINF:-1 tvg-chno="9" tvg-name="NOVE" group-title="DISCOVERY",NOVE
+https://amg16146-wbdi-amg16146c1-samsung-it-1831.playouts.now.amagi.tv/playlist/amg16146-warnerbrosdiscoveryitalia-nove-samsungit/playlist.m3u8
+#EXTINF:-1 tvg-chno="9" tvg-name="NOVE" group-title="DISCOVERY",NOVE
+https://sbshdlu5-lh.akamaihd.net/i/sbshdl_3@810997/master.m3u8
+#EXTINF:-1 tvg-chno="51" tvg-name="TGCOM24" group-title="MEDIASET",TGCOM24
+https://live02-seg.msf.cdn.mediaset.net/live/ch-kf/kf-clr.isml/index.m3u8
+#EXTINF:-1 tvg-chno="48" tvg-name="Rai News 24" group-title="RAI",Rai News 24
+https://rainews2-live.akamaized.net/hls/live/598327/rainews2/rainews2/playlist.m3u8
+#EXTINF:-1 tvg-chno="48" tvg-name="Rai News 24" group-title="RAI",Rai News 24
+https://8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/rainews1/hls/playlist_mo.m3u8
+#EXTINF:-1 tvg-chno="48" tvg-name="Rai News 24" group-title="RAI",Rai News 24
+https://rainews-live.akamaized.net/hls/live/2007836/rainews_1/master.m3u8
+#EXTINF:-1 tvg-chno="48" tvg-name="Rai News 24" group-title="RAI",Rai News 24
+https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=1&output=16
+#EXTINF:-1 tvg-chno="20" tvg-name="20 Mediaset" group-title="MEDIASET",20 Mediaset
+https://live02-seg.msf.cdn.mediaset.net/live/ch-lb/lb-clr.isml/index.m3u8
+#EXTINF:-1 tvg-chno="21" tvg-name="Rai 4" group-title="RAI",Rai 4
+https://raiquattro3-live.akamaized.net/hls/live/2018003/raiquattro3/raiquattro3/playlist.m3u8
+#EXTINF:-1 tvg-chno="22" tvg-name="Iris" group-title="MEDIASET",Iris
+https://live02-seg.msf.cdn.mediaset.net/live/ch-ki/ki-clr.isml/index.m3u8
+#EXTINF:-1 tvg-chno="23" tvg-name="Rai 5" group-title="RAI",Rai 5
+https://raicinque3-live.akamaized.net/hls/live/2018007/raicinque3/raicinque3/playlist.m3u8
+#EXTINF:-1 tvg-chno="24" tvg-name="Rai Movie" group-title="RAI",Rai Movie
+https://raimovie3-live.akamaized.net/hls/live/2018010/raimovie3/raimovie3/playlist.m3u8
+#EXTINF:-1 tvg-chno="25" tvg-name="Rai Premium" group-title="RAI",Rai Premium
+https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746992&output=16
+#EXTINF:-1 tvg-chno="25" tvg-name="Rai Premium" group-title="RAI",Rai Premium
+https://raipremium3-live.akamaized.net/hls/live/2018013/raipremium3/raipremium3/playlist.m3u8
+#EXTINF:-1 tvg-chno="27" tvg-name="Twenty Seven" group-title="MEDIASET",Twenty Seven
+https://live02-seg.msf.cdn.mediaset.net/live/ch-ts/ts-clr.isml/index.m3u8
+#EXTINF:-1 tvg-chno="28" tvg-name="TV2000" group-title="ALTRO",TV2000
+https://hls.live2.meride.tv/hls/live/2028947/pu934tjb/playlist.m3u8
+#EXTINF:-1 tvg-chno="28" tvg-name="TV2000" group-title="ALTRO",TV2000
+https://hls-live-tv2000.akamaized.net/hls/live/2028510/tv2000/master.m3u8
+#EXTINF:-1 tvg-chno="30" tvg-name="La 5" group-title="MEDIASET",La 5
+https://live02-seg.msf.cdn.mediaset.net/live/ch-ka/ka-clr.isml/index.m3u8
+#EXTINF:-1 tvg-chno="32" tvg-name="QVC" group-title="ALTRO",QVC
+https://qrg.akamaized.net/hls/live/2017383/lsqvc1it/master.m3u8
+#EXTINF:-1 tvg-chno="34" tvg-name="Cine34" group-title="MEDIASET",Cine34
+https://live02-seg.msf.cdn.mediaset.net/live/ch-b6/b6-clr.isml/index.m3u8
+#EXTINF:-1 tvg-chno="35" tvg-name="Focus" group-title="MEDIASET",Focus
+https://live02-seg.msf.cdn.mediaset.net/live/ch-fu/fu-clr.isml/index.m3u8
+#EXTINF:-1 tvg-chno="39" tvg-name="Top Crime" group-title="MEDIASET",Top Crime
+https://live02-seg.msf.cdn.mediaset.net/live/ch-lt/lt-clr.isml/index.m3u8
+#EXTINF:-1 tvg-chno="40" tvg-name="Boing" group-title="MEDIASET",Boing
+https://live02-seg.msf.cdn.mediaset.net/live/ch-kb/kb-clr.isml/index.m3u8
+#EXTINF:-1 tvg-chno="42" tvg-name="Rai Gulp" group-title="RAI",Rai Gulp
+https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746953&output=16
+#EXTINF:-1 tvg-chno="42" tvg-name="Rai Gulp" group-title="RAI",Rai Gulp
+https://raigulp3-live.akamaized.net/hls/live/2018015/raigulp3/raigulp3/playlist.m3u8
+#EXTINF:-1 tvg-chno="46" tvg-name="Cartoonito" group-title="MEDIASET",Cartoonito
+https://live02-seg.msf.cdn.mediaset.net/live/ch-la/la-clr.isml/index.m3u8
+#EXTINF:-1 tvg-chno="47" tvg-name="Super!" group-title="ALTRO",Super!
+https://495c5a85d9074f29acffeaea9e0215eb.msvdn.net/super/super_main/super_main_hbbtv/playlist.m3u8
+#EXTINF:-1 tvg-chno="47" tvg-name="Super!" group-title="ALTRO",Super!
+https://vimnitaly.akamaized.net/hls/live/2094034/super/master.m3u8
+#EXTINF:-1 tvg-chno="47" tvg-name="Super!" group-title="ALTRO",Super!
+https://viacomitalytest-lh.akamaihd.net/i/sbshdlive_1@357018/master.m3u8
+#EXTINF:-1 tvg-chno="49" tvg-name="Italia 2" group-title="MEDIASET",Italia 2
+https://live02-seg.msf.cdn.mediaset.net/live/ch-i2/i2-clr.isml/index.m3u8
+#EXTINF:-1 tvg-chno="54" tvg-name="Rai Storia" group-title="RAI",Rai Storia
+https://raistoria3-live.akamaized.net/hls/live/2018017/raistoria3/raistoria3/playlist.m3u8
+#EXTINF:-1 tvg-chno="55" tvg-name="Mediaset Extra" group-title="MEDIASET",Mediaset Extra
+https://live02-seg.msf.cdn.mediaset.net/live/ch-kq/kq-clr.isml/index.m3u8
+#EXTINF:-1 tvg-chno="58" tvg-name="Rai Sport" group-title="RAI",Rai Sport
+https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=358025&output=16
+#EXTINF:-1 tvg-chno="58" tvg-name="Rai Sport" group-title="RAI",Rai Sport
+https://raisport1-live.akamaized.net/hls/live/2003183/raisport1/master.m3u8
+#EXTINF:-1 tvg-chno="60" tvg-name="Sportitalia" group-title="SPORT",Sportitalia
+https://distribution.sportitalialive.it/sportitalia/sihd_abr2/playlist.m3u8
+#EXTINF:-1 tvg-chno="60" tvg-name="Sportitalia" group-title="SPORT",Sportitalia
+https://sportitaliaamd.akamaized.net/live/Sportitalia/hls/F59D8EB0332E783633CDDE8E265844975635D24F/index.m3u8
+#EXTINF:-1 tvg-chno="60" tvg-name="Sportitalia" group-title="SPORT",Sportitalia
+https://di-kzbhv8pw.vo.lswcdn.net/sportitalia/sihd_480p/chunklist.m3u8
