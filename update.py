@@ -8,6 +8,7 @@ import json
 from pathlib import Path
 import re
 import socket
+import official
 from urllib.error import HTTPError, URLError
 from urllib.parse import parse_qsl, urlsplit
 from urllib.request import HTTPRedirectHandler, ProxyHandler, Request, build_opener
@@ -113,14 +114,33 @@ def check(channels):
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--check",action="store_true",help="Controlla i manifesti HLS e scrivi status.json")
+    parser.add_argument("--check",action="store_true",help="Controlla i manifesti e cerca riserve dalle pagine ufficiali")
+    parser.add_argument("--no-discovery",action="store_true",help="Verifica solo le sorgenti già presenti")
     args=parser.parse_args()
     channels=load_channels()
+    status=None
+    if args.check:
+        status=check(channels)
+        if not args.no_discovery:
+            sources=official.load_sources(ROOT/"official_sources.json",channels)
+            loader=official.PageLoader(assert_public_host)
+            results=official.discover(channels,sources,status,loader.load,valid_public_url,
+                lambda url,hosts: official.probe_live(url,hosts,valid_public_url,assert_public_host))
+            status["official_discovery"]=results
+            for added in results["added"]:
+                row=next(c for c in status["channels"] if c["number"]==added["number"])
+                row["sources"].append({"source":added["source"],"result":"manifest_ok"})
+                if not row["manifest_available"]:
+                    row["manifest_available"]=True
+                    status["manifest_available"]+=1
+                status["total_sources"]+=1
+            if results["added_count"]:
+                (ROOT/"channels.json").write_text(json.dumps({"channels":channels},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+            print(f"Nuove riserve ufficiali confermate: {results['added_count']}")
     playlist=render(channels)
     (ROOT/"MyTV.m3u").write_text(playlist,encoding="utf-8")
     print(f"Playlist generata: {len(channels)} canali, {playlist.count('#EXTINF:')} indirizzi.")
-    if args.check:
-        status=check(channels)
+    if status is not None:
         (ROOT/"status.json").write_text(json.dumps(status,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
         print(f"Manifesto raggiungibile per {status['manifest_available']}/{status['total_channels']} canali; gli streaming rimangono tutti nel catalogo.")
 

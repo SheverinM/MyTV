@@ -1,0 +1,205 @@
+{
+  "sources": [
+    {
+      "number": 1,
+      "name": "Rai 1",
+      "page": "https://www.raiplay.it/dirette/rai1",
+      "enabled": true
+    },
+    {
+      "number": 2,
+      "name": "Rai 2",
+      "page": "https://www.raiplay.it/dirette/rai2",
+      "enabled": true
+    },
+    {
+      "number": 3,
+      "name": "Rai 3",
+      "page": "https://www.raiplay.it/dirette/rai3",
+      "enabled": true
+    },
+    {
+      "number": 4,
+      "name": "Rete 4",
+      "page": "https://mediasetinfinity.mediaset.it/diretta/rete-4_cR4",
+      "enabled": true
+    },
+    {
+      "number": 5,
+      "name": "Canale 5",
+      "page": "https://mediasetinfinity.mediaset.it/diretta/canale5_cC5",
+      "enabled": true
+    },
+    {
+      "number": 6,
+      "name": "Italia 1",
+      "page": "https://mediasetinfinity.mediaset.it/diretta/italia1_cI1",
+      "enabled": true
+    },
+    {
+      "number": 7,
+      "name": "La7",
+      "page": "https://www.la7play.it/dirette/la7",
+      "enabled": true
+    },
+    {
+      "number": 8,
+      "name": "TV8",
+      "page": "https://www.tv8.it/streaming",
+      "enabled": true
+    },
+    {
+      "number": 9,
+      "name": "NOVE",
+      "page": "https://nove.tv/",
+      "enabled": false,
+      "reason": "Pagina diretta pubblica non confermata durante la verifica."
+    },
+    {
+      "number": 51,
+      "name": "TGCOM24",
+      "page": "https://mediasetinfinity.mediaset.it/diretta/video_cKF",
+      "enabled": true
+    },
+    {
+      "number": 48,
+      "name": "Rai News 24",
+      "page": "https://www.raiplay.it/dirette/rainews24",
+      "enabled": true
+    },
+    {
+      "number": 20,
+      "name": "20 Mediaset",
+      "page": "https://mediasetinfinity.mediaset.it/diretta/20mediaset_cLB",
+      "enabled": true
+    },
+    {
+      "number": 21,
+      "name": "Rai 4",
+      "page": "https://www.raiplay.it/dirette/rai4",
+      "enabled": true
+    },
+    {
+      "number": 22,
+      "name": "Iris",
+      "page": "https://mediasetinfinity.mediaset.it/diretta/iris_cKI",
+      "enabled": true
+    },
+    {
+      "number": 23,
+      "name": "Rai 5",
+      "page": "https://www.raiplay.it/dirette/rai5",
+      "enabled": true
+    },
+    {
+      "number": 24,
+      "name": "Rai Movie",
+      "page": "https://www.raiplay.it/dirette/raimovie",
+      "enabled": true
+    },
+    {
+      "number": 25,
+      "name": "Rai Premium",
+      "page": "https://www.raiplay.it/dirette/raipremium",
+      "enabled": true
+    },
+    {
+      "number": 27,
+      "name": "Twenty Seven",
+      "page": "https://mediasetinfinity.mediaset.it/diretta/_cTS",
+      "enabled": true
+    },
+    {
+      "number": 28,
+      "name": "TV2000",
+      "page": "https://www.play2000.it/play/live/1",
+      "enabled": true
+    },
+    {
+      "number": 30,
+      "name": "La 5",
+      "page": "https://mediasetinfinity.mediaset.it/diretta/la5_cKA",
+      "enabled": true
+    },
+    {
+      "number": 32,
+      "name": "QVC",
+      "page": "https://www.qvc.it/content/shop-live-tv.html",
+      "enabled": true
+    },
+    {
+      "number": 34,
+      "name": "Cine34",
+      "page": "https://mediasetinfinity.mediaset.it/diretta/cine34_cB6",
+      "enabled": true
+    },
+    {
+      "number": 35,
+      "name": "Focus",
+      "page": "https://mediasetinfinity.mediaset.it/diretta/focus_cFU",
+      "enabled": true
+    },
+    {
+      "number": 39,
+      "name": "Top Crime",
+      "page": "https://mediasetinfinity.mediaset.it/diretta/topcrime_cLT",
+      "enabled": true
+    },
+    {
+      "number": 40,
+      "name": "Boing",
+      "page": "https://mediasetinfinity.mediaset.it/diretta/kids_cKB",
+      "enabled": true
+    },
+    {
+      "number": 42,
+      "name": "Rai Gulp",
+      "page": "https://www.raiplay.it/dirette/raigulp",
+      "enabled": true
+    },
+    {
+      "number": 46,
+      "name": "Cartoonito",
+      "page": "https://mediasetinfinity.mediaset.it/diretta/kids_cLA",
+      "enabled": true
+    },
+    {
+      "number": 47,
+      "name": "Super!",
+      "page": "https://www.supertv.it/",
+      "enabled": false,
+      "reason": "Sito ufficiale: diretta HLS pubblica non documentata."
+    },
+    {
+      "number": 49,
+      "name": "Italia 2",
+      "page": "https://mediasetinfinity.mediaset.it/diretta/italia2_cI2",
+      "enabled": true
+    },
+    {
+      "number": 54,
+      "name": "Rai Storia",
+      "page": "https://www.raiplay.it/dirette/raistoria",
+      "enabled": true
+    },
+    {
+      "number": 55,
+      "name": "Mediaset Extra",
+      "page": "https://mediasetinfinity.mediaset.it/diretta/mediasetextra_cKQ",
+      "enabled": true
+    },
+    {
+      "number": 58,
+      "name": "Rai Sport",
+      "page": "https://www.raiplay.it/dirette/raisport",
+      "enabled": true
+    },
+    {
+      "number": 60,
+      "name": "Sportitalia",
+      "page": "https://sportitalialive.it/sihd/",
+      "enabled": false,
+      "reason": "Il sito ufficiale ha mostrato una restrizione geografica."
+    }
+  ]
+}

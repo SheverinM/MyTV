@@ -9,6 +9,8 @@ on:
     paths:
       - channels.json
       - update.py
+      - official.py
+      - official_sources.json
       - tests/**
       - .github/workflows/update.yml
 
@@ -23,7 +25,7 @@ jobs:
   update:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     permissions:
       contents: write
     steps:
@@ -39,7 +41,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -- MyTV.m3u status.json
+          git add -- channels.json MyTV.m3u status.json
           if git diff --cached --quiet; then
             echo "Nessuna modifica."
           else
