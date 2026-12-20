@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-19T10:50:29+00:00",
+  "checked_at": "2026-12-20T10:53:55+00:00",
   "channels": [
     {
       "number": 1,
@@ -427,7 +427,7 @@
       "sources": [
         {
           "source": 1,
-          "result": "manifest_ok"
+          "result": "unreachable"
         },
         {
           "source": 2,
@@ -438,10 +438,10 @@
           "result": "http_403"
         }
       ],
-      "manifest_available": true
+      "manifest_available": false
     }
   ],
-  "manifest_available": 7,
+  "manifest_available": 6,
   "total_channels": 33,
   "total_sources": 52,
   "note": "Controllo del manifesto HLS dalla rete GitHub, non della riproduzione video sul dispositivo. Nessun indirizzo eliminato o sostituito automaticamente.",
@@ -612,7 +612,7 @@
       {
         "number": 60,
         "name": "Sportitalia",
-        "state": "existing_manifest_available"
+        "state": "manual_review"
       }
     ],
     "note": "Solo pagine ufficiali e pubbliche; mai playlist esterne. Nessun link attivo o riserva esistente viene rimosso."
@@ -644,7 +644,7 @@
         "name": "IPTV-org Italia",
         "state": "ok",
         "counts": {
-          "unmatched": 338,
+          "unmatched": 345,
           "matched": 67,
           "already_present": 10,
           "unsupported_or_private": 31,
