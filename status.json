@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-23T12:25:15+00:00",
+  "checked_at": "2026-12-24T12:33:52+00:00",
   "channels": [
     {
       "number": 1,
@@ -427,7 +427,7 @@
       "sources": [
         {
           "source": 1,
-          "result": "unreachable"
+          "result": "manifest_ok"
         },
         {
           "source": 2,
@@ -438,10 +438,10 @@
           "result": "http_403"
         }
       ],
-      "manifest_available": false
+      "manifest_available": true
     }
   ],
-  "manifest_available": 6,
+  "manifest_available": 7,
   "total_channels": 33,
   "total_sources": 52,
   "note": "Controllo del manifesto HLS dalla rete GitHub, non della riproduzione video sul dispositivo. Nessun indirizzo eliminato o sostituito automaticamente.",
@@ -612,7 +612,7 @@
       {
         "number": 60,
         "name": "Sportitalia",
-        "state": "manual_review"
+        "state": "existing_manifest_available"
       }
     ],
     "note": "Solo pagine ufficiali e pubbliche; mai playlist esterne. Nessun link attivo o riserva esistente viene rimosso."
