@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-25T12:19:57+00:00",
+  "checked_at": "2026-12-26T11:45:00+00:00",
   "channels": [
     {
       "number": 1,
@@ -644,7 +644,7 @@
         "name": "IPTV-org Italia",
         "state": "ok",
         "counts": {
-          "unmatched": 345,
+          "unmatched": 346,
           "matched": 67,
           "already_present": 10,
           "unsupported_or_private": 31,
