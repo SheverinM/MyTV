@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-29T13:38:03+00:00",
+  "checked_at": "2026-12-30T12:54:42+00:00",
   "channels": [
     {
       "number": 1,
@@ -364,7 +364,7 @@
         },
         {
           "source": 2,
-          "result": "http_403"
+          "result": "http_400"
         },
         {
           "source": 3,
@@ -644,10 +644,10 @@
         "name": "IPTV-org Italia",
         "state": "ok",
         "counts": {
-          "unmatched": 321,
-          "matched": 56,
+          "unmatched": 322,
+          "matched": 57,
           "already_present": 10,
-          "unsupported_or_private": 20,
+          "unsupported_or_private": 21,
           "candidate": 8,
           "new_host_review": 17,
           "not_hls": 1,
