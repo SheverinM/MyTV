@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-30T12:54:42+00:00",
+  "checked_at": "2026-12-31T13:13:21+00:00",
   "channels": [
     {
       "number": 1,
@@ -153,7 +153,7 @@
         },
         {
           "source": 2,
-          "result": "manifest_ok"
+          "result": "http_403"
         },
         {
           "source": 3,
@@ -227,7 +227,7 @@
       "sources": [
         {
           "source": 1,
-          "result": "not_m3u"
+          "result": "http_403"
         },
         {
           "source": 2,
@@ -334,7 +334,7 @@
       "sources": [
         {
           "source": 1,
-          "result": "not_m3u"
+          "result": "http_403"
         },
         {
           "source": 2,
@@ -412,7 +412,7 @@
       "sources": [
         {
           "source": 1,
-          "result": "not_m3u"
+          "result": "http_403"
         },
         {
           "source": 2,
